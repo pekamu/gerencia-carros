@@ -1,0 +1,15 @@
+{
+  "name": "gerencia-carros",
+  "version": "1.0.0",
+  "description": "Site de gerência de carros com Node.js, Express, EJS e MongoDB",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "express-session": "^1.18.1",
+    "mongodb": "^6.10.0"
+  }
+}

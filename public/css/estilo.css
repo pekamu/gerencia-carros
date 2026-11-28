@@ -1,0 +1,76 @@
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background-color: #e8f1f8;
+  color: #222;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+a {
+  color: #1d5c96;
+}
+
+form {
+  margin: 0;
+}
+
+input {
+  display: block;
+  width: 250px;
+  margin: 5px auto 15px;
+  padding: 8px;
+}
+
+button {
+  padding: 7px 14px;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+.tabela {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+table {
+  border-collapse: collapse;
+  background-color: #fff;
+}
+
+th,
+td {
+  padding: 8px 12px;
+  border: 1px solid #bbb;
+}
+
+.acoes {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.sucesso {
+  color: #176b2c;
+}
+
+.erro,
+.esgotado {
+  color: #b00020;
+  font-weight: bold;
+}

@@ -1,0 +1,23 @@
+<%- include('partials/topo') %>
+
+<h1>Atualizar carro</h1>
+
+<form action="/gerencia/editar/<%= carro._id %>" method="POST">
+  <label for="marca">Marca</label>
+  <input type="text" id="marca" name="marca" value="<%= carro.marca %>" required>
+
+  <label for="modelo">Modelo</label>
+  <input type="text" id="modelo" name="modelo" value="<%= carro.modelo %>" required>
+
+  <label for="ano">Ano</label>
+  <input type="number" id="ano" name="ano" min="1900" max="2100" value="<%= carro.ano %>" required>
+
+  <label for="qtde_disponivel">Quantidade disponível</label>
+  <input type="number" id="qtde_disponivel" name="qtde_disponivel" min="0" value="<%= carro.qtde_disponivel %>" required>
+
+  <button type="submit">Salvar alterações</button>
+</form>
+
+<p><a href="/gerencia">Voltar</a></p>
+
+<%- include('partials/rodape') %>

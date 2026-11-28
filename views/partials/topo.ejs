@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= titulo %></title>
+  <link rel="stylesheet" href="/css/estilo.css">
+</head>
+<body>
+  <nav>
+    <a href="/projetos">Início</a>
+    <a href="/carros">Carros</a>
+    <a href="/gerencia">Gerência</a>
+    <% if (usuario) { %>
+      <form action="/sair" method="POST">
+        <button type="submit">Sair</button>
+      </form>
+    <% } else { %>
+      <a href="/login">Entrar</a>
+      <a href="/cadastro">Criar conta</a>
+    <% } %>
+  </nav>
+
+  <% if (aviso) { %>
+    <p class="<%= aviso.tipo %>"><%= aviso.texto %></p>
+  <% } %>

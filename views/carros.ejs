@@ -1,0 +1,34 @@
+<%- include('partials/topo') %>
+
+<h1>Carros disponíveis</h1>
+
+<% if (carros.length === 0) { %>
+  <p>Nenhum carro cadastrado ainda.</p>
+<% } else { %>
+  <div class="tabela">
+    <table>
+      <tr>
+        <th>Marca</th>
+        <th>Modelo</th>
+        <th>Ano</th>
+        <th>Quantidade</th>
+      </tr>
+      <% carros.forEach(carro => { %>
+        <tr>
+          <td><%= carro.marca %></td>
+          <td><%= carro.modelo %></td>
+          <td><%= carro.ano %></td>
+          <td>
+            <% if (carro.qtde_disponivel === 0) { %>
+              <span class="esgotado">Esgotado</span>
+            <% } else { %>
+              <%= carro.qtde_disponivel %>
+            <% } %>
+          </td>
+        </tr>
+      <% }) %>
+    </table>
+  </div>
+<% } %>
+
+<%- include('partials/rodape') %>

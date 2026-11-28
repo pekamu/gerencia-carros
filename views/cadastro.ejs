@@ -1,0 +1,20 @@
+<%- include('partials/topo') %>
+
+<h1>Criar conta</h1>
+
+<form action="/cadastro" method="POST">
+  <label for="nome">Nome</label>
+  <input type="text" id="nome" name="nome" required>
+
+  <label for="login">Login</label>
+  <input type="text" id="login" name="login" required>
+
+  <label for="senha">Senha</label>
+  <input type="password" id="senha" name="senha" required>
+
+  <button type="submit">Cadastrar</button>
+</form>
+
+<p>Já tem conta? <a href="/login">Entrar</a></p>
+
+<%- include('partials/rodape') %>
